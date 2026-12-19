@@ -1,6 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
+- https://gamma.app/docs/Lodge-Selva-proteger-la-operacion-antes-de-abrir-rxxjojqo8jtx4bl
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
